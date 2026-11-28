@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>노을의 기록 | 게임</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.html">노을의 기록<small>MY LITTLE JOURNAL</small></a>
+    <nav><a href="index.html">홈</a><a class="active" href="game.html">게임</a><a href="about.html">나의 소개</a><a
+            href="location.html">오시는 길</a></nav>
+</header>
+<main>
+    <section class="page-banner">
+        <div class="eyebrow">A LITTLE PLAY TIME</div>
+        <h1>노을 속 별 찾기</h1>
+        <p>반짝이는 별을 눌러 점수를 모아보세요.</p></section>
+    <section class="content">
+        <div class="game-panel">
+            <div class="eyebrow">SUNSET STAR CATCHER</div>
+            <h2>별을 몇 개나 찾을 수 있을까요?</h2>
+            <div class="score">점수 <strong id="score">0</strong>점</div>
+            <div class="play-area" id="playArea">
+                <button class="star" id="star" aria-label="별 잡기">✦</button>
+            </div>
+            <p class="game-help">시작하기를 누른 다음, 화면에 나타나는 별을 클릭하세요.<br>20초 동안 별을 모으면 게임이 끝납니다.</p>
+            <button class="action" id="start">게임 시작</button>
+            <p id="message" class="game-help" aria-live="polite"></p></div>
+    </section>
+</main>
+<footer class="site-footer">© 2026 MY LITTLE JOURNAL · MADE WITH A WARM HEART</footer>
+<script src="game.js"></script>
+</body>
+</html>
